@@ -23,7 +23,7 @@ management:
   opentelemetry:
     resource-attributes:
       service.name: ${spring.application.name}
-      deployment.environment: "development"
+      deployment.environment: "staging"
     logging:
       export:
         otlp:
